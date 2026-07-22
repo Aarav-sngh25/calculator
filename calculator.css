@@ -1,0 +1,37 @@
+
+
+      body {
+        background-color: #111318;
+      }
+
+      button {
+        background-color: #383B47;
+        border: none;
+        color: #F5F5F5;
+        border-radius: 50%;
+        font-size: 47px;
+        width: 75px;
+        height: 75px;
+        
+      }
+
+      .operators {
+        background-color: #5A587D;
+        border: none;
+        color: #D8C7FF;
+      }
+
+      .result {
+        background-color: #C9B3FF;
+        color: #2A2635;
+      }
+
+      .all-clear {
+        background-color: #02367a;
+      }
+
+      .upd-calc {
+        font-size: 50px;
+        color: rgb(243, 195, 245);
+        margin-left: 17px;
+      }
