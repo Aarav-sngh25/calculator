@@ -1,5 +1,7 @@
-
 console.log('Calculator Loaded!')
+
+
+
 let calculation = localStorage.getItem('calculation') || ''
 updateDom();
 
